@@ -9,10 +9,12 @@ plo_type: "short"
 tags: [Data Sovereignty]
 course:
   - "LIBR 509: Foundations of Resource Description and Knowledge Organization"
+  - "LIBR 569: The Information Worlds of Climate Justice"
   - "ARST 573: Archival Systems and the Profession"
   - "ARST 591: Archival Research and Scholarship"
 artifact:
   - "LIBR 509 ePortfolio (2025): analyses of Local Contexts TK and BC Labels and Brian Deer Classification"
+  - "LIBR 569 Climate Justice Playlist (2025)"
   - "The Fundamentals of OCAP® training (First Nations Information Governance Centre, 2025)"
   - "ARST 591 Research Foundations Paper (2026): Reflexive Research Statement"
 ---
@@ -34,8 +36,9 @@ Score: 16/20
 ## Artifacts
 
 - [LIBR 509 ePortfolio (2025)](https://laurenstclair.portfolio.arts.ubc.ca/), particularly [Controlled Vocabulary – Analyze: Local Contexts TK and BC Labels](https://laurenstclair.portfolio.arts.ubc.ca/activities/controlled-vocabulary-analyze/) and [Classification – Analyze: Brian Deer Classification](https://laurenstclair.portfolio.arts.ubc.ca/activities/classification-analyze/).
+- _Relationality as Resilience / Resilience as Sustainability: Cultivating Networks of Hope Amid Climate Crises_, LIBR 569 (2025). PDF: [Climate Justice Playlist]({{ '/files/Climate_Justice_Playlist_LIBR 569_Lauren-St-Clair.pdf' | relative_url }})
 - The Fundamentals of OCAP® training, First Nations Information Governance Centre (2025).
-- _Infrastructures of Archival Solidarity: Community Archival Sustainability, Mutual Aid, and Reciprocal Practice & Research_, ARST 591 Research Foundations Paper (2026), particularly the reflexive research statement (pp. 2–3).
+- _Infrastructures of Archival Solidarity: Community Archival Sustainability, Mutual Aid, and Reciprocal Practice & Research_, ARST 591 Research Foundations Paper (2026)
 
 ## Reflection
 
