@@ -33,6 +33,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build JavaScript
+        run: |
+          npm install --no-package-lock --no-audit --no-fund
+          npm run build:js
       - name: Setup Ruby
         # https://github.com/ruby/setup-ruby/releases/tag/v1.349.0
         uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973
