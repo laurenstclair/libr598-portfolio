@@ -1,0 +1,227 @@
+---
+layout: archive
+title: "Program Learning Outcomes (PLOs)"
+permalink: /plos/
+author_profile: true
+redirect_from:
+  - /portfolio/
+---
+
+{% include base_path %} {% assign plos = site.portfolio | where:
+"portfolio_type", "plo" | sort: "plo_number" %} {% assign reflection_types =
+"short,long" | split: "," %} {% assign previous = nil %} {% include
+group-by-array collection=plos field="tags" %} {% assign skills = group_names %}
+{% assign previous = nil %} {% include group-by-array collection=plos
+field="course" %} {% assign courses = group_names %}
+
+<details class="plo-filter-accordion" id="plo-filters">
+  <summary>Filter PLOs</summary>
+  <div class="plo-filter">
+    <!-- <p>
+      Choose one reflection type and any number of skills or courses. Multiple
+      selections within Skills or Courses match any selected item; using both
+      requires a PLO to match at least one from each.
+    </p> -->
+    <div class="plo-filter__groups">
+      <fieldset class="plo-filter__group">
+        <legend>Reflection type</legend>
+        <div class="plo-filter__type-options">
+          <label class="plo-filter__type-option">
+            <input
+              class="plo-filter__control"
+              type="radio"
+              name="plo-reflection-type"
+              data-filter-group="type"
+              value=""
+              checked
+            />
+            <span>All</span>
+          </label>
+          {% for reflection_type in reflection_types %}
+          <label class="plo-filter__type-option">
+            <input
+              class="plo-filter__control"
+              type="radio"
+              name="plo-reflection-type"
+              data-filter-group="type"
+              value="{{ reflection_type | escape }}"
+            />
+            <span>{{ reflection_type | capitalize }}-form</span>
+          </label>
+          {% endfor %}
+        </div>
+      </fieldset>
+
+      <fieldset class="plo-filter__group">
+        <legend>Skills</legend>
+        <div class="plo-filter__checkbox-options">
+          {% for skill in skills %} {% unless skill == "" %}
+          <label class="plo-filter__checkbox-option">
+            <input
+              class="plo-filter__control"
+              type="checkbox"
+              data-filter-group="skill"
+              value="{{ skill | escape }}"
+            />
+            <span>{{ skill | escape }}</span>
+          </label>
+          {% endunless %} {% endfor %}
+        </div>
+      </fieldset>
+
+      <fieldset class="plo-filter__group">
+        <legend>Courses</legend>
+        <div class="plo-filter__checkbox-options">
+          {% for course in courses %} {% unless course == "" %}
+          <label class="plo-filter__checkbox-option">
+            <input
+              class="plo-filter__control"
+              type="checkbox"
+              data-filter-group="course"
+              value="{{ course | escape }}"
+            />
+            <span>{{ course | escape }}</span>
+          </label>
+          {% endunless %} {% endfor %}
+        </div>
+      </fieldset>
+    </div>
+    <button class="btn" id="clear-plo-filters" type="button">
+      Clear filters
+    </button>
+  </div>
+</details>
+
+<p class="plo-filter__status" id="plo-filter-status" aria-live="polite"></p>
+
+<div
+  class="plo-view-controls"
+  id="plo-view-controls"
+  role="group"
+  aria-label="Choose PLO display"
+>
+  <button
+    class="plo-view-controls__button"
+    type="button"
+    data-view="list"
+    aria-pressed="true"
+  >
+    List
+  </button>
+  <button
+    class="plo-view-controls__button"
+    type="button"
+    data-view="grid"
+    aria-pressed="false"
+  >
+    Grid
+  </button>
+</div>
+
+<div class="plo-posts" id="plo-posts">
+  {% for post in plos %}
+  <div
+    class="plo-filter__result"
+    data-plo-type="{{ post.plo_type | downcase | escape }}"
+    data-skills="{{ post.tags | jsonify | escape }}"
+    data-courses="{{ post.course | jsonify | escape }}"
+  >
+    {% include archive-single.html %}
+  </div>
+  {% else %}
+  <p>
+    Program learning outcomes will appear here as they are added to the
+    portfolio.
+  </p>
+  {% endfor %}
+</div>
+
+<script>
+  (() => {
+    const filter = document.querySelector(".plo-filter");
+    const filterAccordion = document.getElementById("plo-filters");
+    const filterControls = Array.from(
+      filter.querySelectorAll(".plo-filter__control"),
+    );
+    const results = Array.from(
+      document.querySelectorAll(".plo-filter__result"),
+    );
+    const status = document.getElementById("plo-filter-status");
+    const clearButton = document.getElementById("clear-plo-filters");
+    const controls = document.getElementById("plo-view-controls");
+    const posts = document.getElementById("plo-posts");
+    const buttons = Array.from(controls.querySelectorAll("[data-view]"));
+
+    if (window.location.hash === "#plo-filters") {
+      filterAccordion.open = true;
+    }
+
+    function updateResults() {
+      const selectedType =
+        filterControls.find(
+          (control) =>
+            control.checked && control.dataset.filterGroup === "type",
+        )?.value || "";
+      const selectedSkills = filterControls
+        .filter(
+          (control) =>
+            control.checked && control.dataset.filterGroup === "skill",
+        )
+        .map((control) => control.value);
+      const selectedCourses = filterControls
+        .filter(
+          (control) =>
+            control.checked && control.dataset.filterGroup === "course",
+        )
+        .map((control) => control.value);
+      let visibleCount = 0;
+
+      results.forEach((result) => {
+        const skills = JSON.parse(result.dataset.skills || "null") || [];
+        const courses = JSON.parse(result.dataset.courses || "null") || [];
+        const matchesType =
+          selectedType === "" || selectedType === result.dataset.ploType;
+        const matchesSkill =
+          selectedSkills.length === 0 ||
+          selectedSkills.some((skill) => skills.includes(skill));
+        const matchesCourse =
+          selectedCourses.length === 0 ||
+          selectedCourses.some((course) => courses.includes(course));
+        const visible = matchesType && matchesSkill && matchesCourse;
+
+        result.hidden = !visible;
+        if (visible) visibleCount += 1;
+      });
+
+      status.textContent =
+        selectedType === "" &&
+        selectedSkills.length === 0 &&
+        selectedCourses.length === 0
+          ? `Showing all ${visibleCount} PLOs.`
+          : `${visibleCount} PLO${visibleCount === 1 ? "" : "s"} match the selected filters.`;
+    }
+
+    filterControls.forEach((control) =>
+      control.addEventListener("change", updateResults),
+    );
+    clearButton.addEventListener("click", () => {
+      filterControls.forEach((control) => {
+        control.checked =
+          control.dataset.filterGroup === "type" && control.value === "";
+      });
+      updateResults();
+    });
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const isGrid = button.dataset.view === "grid";
+        posts.classList.toggle("plo-posts--grid", isGrid);
+        buttons.forEach((control) => {
+          control.setAttribute("aria-pressed", String(control === button));
+        });
+      });
+    });
+
+    updateResults();
+  })();
+</script>
