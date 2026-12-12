@@ -19,9 +19,9 @@ course:
   - "LIBR 596: Professional Experience"
   - "ARST 596: Professional Experience"
 artifact:
+  - "The B.B.U.N.O. Collection: Project Plan and Term Project, LIBR 582 (2026), co-developed with Stephanie Weber"
   - "ARST 535 term project, Archival Infrastructures of Solidarity: Preserving Past and Present Sites of Resistance (2026)"
   - "Descriptive work and creation of records in CollectiveAccess for the Woman Alive series a part of the Vancouver Status of Women (VSW) fonds at VIVO Media Arts Centre's Crista Dahl Media Library & Archive (2025–2026)"
-  - "The B.B.U.N.O. Collection: Project Plan and Term Project, ARST 556/LIBR 582 (2026), co-developed with Stephanie Weber"
 ---
 
 ## Outcome
@@ -30,8 +30,8 @@ Contribute to the advancement of the field through informed practice, service an
 
 ## Artifacts
 
+- The B.B.U.N.O. Collection: Project Plan and Term Project, LIBR 582 (2026), co-developed with Stephanie Weber
 - ARST 535 term project, Archival Infrastructures of Solidarity: Preserving Past and Present Sites of Resistance (2026)
-- The B.B.U.N.O. Collection: Project Plan and Term Project, ARST 556/LIBR 582 (2026), co-developed with Stephanie Weber
 
 Supporting artifacts:
 

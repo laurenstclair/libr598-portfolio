@@ -25,9 +25,9 @@ Contribute to the advancement of the field through informed practice, service an
 
 ## Artifacts
 
+- [_Caring for community memory in times of change or precarity_](https://community-memory-toolkit.gitbook.io/caring-for-community-memory-in-times-of-change), LIBR 567 prototype toolkit (2026).
 - Iwen, Zannelle, and Lauren St. Clair. _Back to Basics: Digital Education in Today’s Archival Graduate Programs_. ACA 2026 Virtual Conference, Emerging Voices presentation (2026). Co-developed with Zannelle Iwen; see also the [collaborative Digital Literacy Toolkit](https://docs.google.com/spreadsheets/d/1wJvObjpLN50_19xS9BMGI6a7fAtEBX4AJN_u4ZNzJnM/edit?usp=sharing).
 - _How to Digitize Standard Definition Video_ (2025), prototype user guide developed during my professional experience at VIVO Media Arts Centre. The guide draws on existing organizational workflows and resources, including Vtape's _Cassette Condition Assessment_. PDF: [How to Digitize Standard Definition Video]({{ '/files/%28Prototype%29%20How%20to%20Digitize%20Standard%20Definition%20Video.pdf' | relative_url }})
-- [_Caring for community memory in times of change or precarity_](https://community-memory-toolkit.gitbook.io/caring-for-community-memory-in-times-of-change), LIBR 567 prototype toolkit (2026).
 - _Infrastructures of Archival Solidarity: Community Archival Sustainability, Mutual Aid, and Reciprocal Practice & Research_, ARST 591 Research Foundations Paper (2026). PDF: [Research Foundations Paper]({{ '/files/ARST-591_Research-Foundations-Paper_Lauren-St-Clair.pdf' | relative_url }})
 
 ## Reflection

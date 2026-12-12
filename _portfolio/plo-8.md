@@ -8,7 +8,9 @@ featured: true
 plo_type: "short"
 tags: [Research]
 course:
+  - "LIBR 507: Methods of Research and Evaluation in Information Organizations"
   - "ARST 591: Archival Research and Scholarship"
+  - "LIBR 567: Scholarly Communication and Knowledge Mobilization"
 artifact:
   - "Infrastructures of Archival Solidarity: Community Archival Sustainability, Mutual Aid, and Reciprocal Practice & Research, ARST 591 Research Foundations Paper (2026)"
 ---
@@ -30,7 +32,7 @@ Score: 16/20
 ## Artifacts
 
 - _Infrastructures of Archival Solidarity: Community Archival Sustainability, Mutual Aid, and Reciprocal Practice & Research_, ARST 591 Research Foundations Paper (December 2026).
-- Supporting artifact: LIBR 567 community memory toolkit, described in PLO 6
+- Supporting artifact: LIBR 567 community memory toolkit (see PLO 6)
 
 ## Reflection
 
