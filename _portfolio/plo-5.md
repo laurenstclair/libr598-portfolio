@@ -22,6 +22,14 @@ Reflect in an informed and critical manner on information infrastructures and pr
 
 ## Self-assessment
 
+Score: 17/20
+
+- Relevance to career development: 4/4
+- Competency to apply in the field: 3/4
+- Relevance to prior studies and work: 4/4
+- Critical engagement and growth: 3/4
+- Evidence of achievement or relevance of artifact: 3/4
+
 ## Artifacts
 
 - B.B.U.N.O. collection: [CONTENTdm](https://cdm15935.contentdm.oclc.org/digital/collection/p15935coll124]); [Arca/Islandora](https://ubcischool.arcabc.ca/building-bridges-untitled-number-one-bbuno-collection)
