@@ -49,13 +49,14 @@
 }
 
 .page__content {
-
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid var(--global-border-color);
   }
 
-  p, li, dl {
+  p,
+  li,
+  dl {
     font-size: 1em;
   }
 
@@ -123,7 +124,7 @@
         margin-inline: 0.35em 0;
       }
 
-      &::before {
+      &::after {
         font: var(--fa-font-solid);
         content: "\f0c1";
         content: "\f0c1" / "Permalink";
@@ -262,7 +263,6 @@
   text-transform: uppercase;
 }
 
-
 /*
    Page meta
    ========================================================================== */
@@ -287,7 +287,6 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
-
 
 /*
    Page taxonomy
@@ -317,7 +316,6 @@
     color: var(--global-link-color-hover);
   }
 }
-
 
 /*
    Comments
@@ -413,7 +411,6 @@
     text-decoration: none;
   }
 }
-
 
 /*
    Related
