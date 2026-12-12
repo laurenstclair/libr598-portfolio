@@ -12,7 +12,7 @@ hide_author_bio: true
 
 This portfolio brings together projects, coursework, experience, and skills that demonstrate progress toward the 10 [Program Learning Outcomes (PLOs)]({{ base_path }}/plos/).
 
-I'm an information professional interested in participatory and community-oriented information work with an MLIS and MAS from the UBC School of Information (2024–2027). I hold a BSc in Computer Science from UBC Okanagan and previously worked as an undergraduate research assistant with the SpokenWeb Project (2019–2020). My research and career interests include data justice, community archives, digital preservation, infrastructures of solidarity and relationality, and their implications for community archive / library agency and sustainability. [Read more]({{ base_path }}/about/).
+I'm an information professional interested in participatory and community-oriented information work with an MLIS and MAS from the UBC School of Information (2024–2027). I hold a BSc in Computer Science from UBC Okanagan and previously worked as an undergraduate research assistant with the SpokenWeb Project (2019–2020). My research and career interests include data justice, community archives, digital preservation, infrastructures of solidarity and relationality, and their implications for libraries and community archive sustainability. [Read more]({{ base_path }}/about/).
 
 ## Program Learning Outcomes (PLOs)
 
