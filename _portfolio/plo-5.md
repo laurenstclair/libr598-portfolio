@@ -32,10 +32,6 @@ Score: 17/20
 
 ## Artifacts
 
-- B.B.U.N.O. collection: [CONTENTdm](https://cdm15935.contentdm.oclc.org/digital/collection/p15935coll124]); [Arca/Islandora](https://ubcischool.arcabc.ca/building-bridges-untitled-number-one-bbuno-collection)
-
-## Reflection
-
 - The Building Bridges Untitled Number One (B.B.U.N.O.) Collection, ARST 556/LIBR 582 (2026), co-developed with Stephanie Weber in consultation with UNIT/PITT: [CONTENTdm](https://cdm15935.contentdm.oclc.org/digital/collection/p15935coll124); [Arca/Islandora](https://ubcischool.arcabc.ca/building-bridges-untitled-number-one-bbuno-collection).
 - The linked collections contain materials created by others; rights and access conditions remain with their respective rights holders. My contribution was to the collaborative digitization project, not the creation of the original materials.
 
